@@ -1,6 +1,6 @@
 Parte do aplicativo referente aos filmes
 
-#1 - Página inicial
+1 - Página inicial
 
 Resumo da página
 
