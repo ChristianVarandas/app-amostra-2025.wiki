@@ -1,0 +1,1 @@
+Essa página é pra ter uma ideia geral do app, o objetivo e a relação com o jogo.
