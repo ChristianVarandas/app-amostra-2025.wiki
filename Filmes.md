@@ -16,7 +16,7 @@ Nessa página é possível visualizar as imagens das capas dos filmes apresentad
 
 # 2 - Páginas dos filmes
 
-As páginas dos filmes seguem um mesmo padrão, a única coisa que realmente altera 
+As páginas dos filmes seguem um mesmo padrão, a única coisa que realmente altera é o conteúdo
 
 Widgets:
 
