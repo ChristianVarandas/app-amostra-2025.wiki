@@ -2,14 +2,17 @@ Essa parte do aplicativo tem o intuito de informar o usuário, sobre os filmes u
 
 # 1 - Página de Login
 
-Descrição
+A primeira página do aplicativo, onde na parte superior há o nome do mesmo, e na parte do meio duas caixas de texto com ícones sinalizando, ali é onde o usuário digita seu email e senha. Logo abaixo, um botão "Entrar", que se clicado após as informações preenchidas, leva até a página principal.
 
 ### Widgets utilizados:
--
--
--
+- Caixa de texto: <br> Disponíveis para o usuário digitar.
+- Ícone: <br> Utilizados para sinalizar visualmente em qual caixa o usuário digita seu email e sua senha.
+- Texto: <br> No nome do aplicativo e também nas caixas de texto menos destacado, com o mesmo objetivo dos ícones.
+- Botão: <br> Botão que leva o usuário até a próxima página, se preenchidas as informações acima.
 
-# 2 - Página inicial
+![image](https://github.com/user-attachments/assets/81613c65-497e-4855-835f-d8dd79308302)
+
+# 2 - Página principal
 
 Nessa página é possível visualizar as imagens das capas dos filmes apresentados. Também conta com novidades recentes na parte de cima da tela. Ao clicar em qualquer um dos filmes na parte de baixo, o usuário é levado até outra página, com informações específicas sobre os filmes. Nessa mesma parte de baixo, é possível arrastar as imagens para o lado, vendo os outros filmes disponíveis. Na parte superior, conta com uma barra de pesquisa, para facilitar a busca pelo filme desejado. Abaixo desta um botão que leva aos filmes listados como favoritos, e outro para acessar o histórico de busca. Na parte inferior da tela, possui uma barra com um símbolo de casa, que representa a tela principal, ao clicar nele, é levado para ela.
 
@@ -44,7 +47,7 @@ As páginas dos filmes seguem um mesmo padrão, a única coisa que realmente alt
 
 # 4 - Mapa de navegação
 
-No mapa de navegação, podemos ver como funcionam as transições de uma página à outra, os métodos de entrada e saída delas. Ao clicar em "entrar", o usuário é levado para a página inicial. 
+No mapa de navegação, podemos ver como funcionam as transições de uma página à outra, os métodos de entrada e saída delas. Ao clicar em "entrar", o usuário é levado para a página principal. 
 
 ![image](https://github.com/user-attachments/assets/a44c6c5a-e404-441b-a0d0-28ffdca3d388)
 
