@@ -1,5 +1,3 @@
-Essa parte do aplicativo tem o intuito de informar o usuário, sobre os filmes usados como referência para o desenvolvimento do jogo.
-
 # 1 - Página de Login
 
 A primeira página do aplicativo, onde na parte superior há o nome do mesmo, e na parte do meio duas caixas de texto com ícones sinalizando, ali é onde o usuário digita seu email e senha. Logo abaixo, um botão "Entrar", que se clicado após as informações preenchidas, leva até a página principal.
