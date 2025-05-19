@@ -1,1 +1,0 @@
-Parte para falar dos jogos que alguns dos filmes se inspiram.
