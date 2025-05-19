@@ -16,7 +16,7 @@ Nessa página é possível visualizar as imagens das capas dos filmes apresentad
 
 # 2 - Páginas dos filmes
 
-Resumo sobre a página
+As páginas dos filmes seguem um mesmo padrão, a única coisa que realmente altera 
 
 Widgets:
 
@@ -24,7 +24,14 @@ Widgets:
 - Widget
 - Widget
 
-![image](https://github.com/user-attachments/assets/6e5fdbc9-0f90-44c1-97fe-1eea11785842)
-![image](https://github.com/user-attachments/assets/cf974f52-77a2-4fc2-875a-14417c35d93f)
+![image](https://github.com/user-attachments/assets/6d2cd0b8-0518-467f-b415-7158978374ee)
+![image](https://github.com/user-attachments/assets/c876db9c-b210-4f05-bafe-cd63152603a5)
+
+![image](https://github.com/user-attachments/assets/a6d4b06c-af41-4c90-8566-72c24c78650b)
+![image](https://github.com/user-attachments/assets/8ac6fa36-a87c-45d5-93ed-10af7c7bc782)
+
+![image](https://github.com/user-attachments/assets/6847efd6-285d-46c5-b880-cc6ed94e17ae)
+![image](https://github.com/user-attachments/assets/38e34979-c574-48fb-beb2-8921b6ad6799)
+
 
 
