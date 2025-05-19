@@ -47,7 +47,7 @@ As páginas dos filmes seguem um mesmo padrão, a única coisa que realmente alt
 
 # 4 - Mapa de navegação
 
-No mapa de navegação, podemos ver como funcionam as transições de uma página à outra, os métodos de entrada e saída delas. Ao clicar em "entrar", o usuário é levado para a página principal. 
+No mapa de navegação, podemos ver como funcionam as transições de uma página à outra, os métodos de entrada e saída delas. Ao clicar em "entrar", o usuário é levado para a página principal. Nesta, é possível clicar em um dos três filmes, que levam as suas respectivas páginas. As três possuem o mesmo formato, sendo que a única coisa diferente entre as três, é o conteúdo. Logo, em cada página dos filmes, existem dois botões de retorno para a tela principal: O nome do aplicativo e o ícone de casa na barra inferior.
 
 ![image](https://github.com/user-attachments/assets/a44c6c5a-e404-441b-a0d0-28ffdca3d388)
 
