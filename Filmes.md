@@ -18,11 +18,11 @@ Nessa página é possível visualizar as imagens das capas dos filmes apresentad
 
 As páginas dos filmes seguem um mesmo padrão, a única coisa que realmente altera é o conteúdo. Na parte superior o nome do aplicativo, e uma parte contendo a foto de capa do filme, e informações como: Nome, gênero, lançamento, elenco e a empresa responsável pela distribuição. Na parte do meio, mais informações sobre sinopse, trailer, e as redes sociais da empresa. O usuário pode arrastar a tela para baixo, tendo acesso a todas essas informações e a imagens dos respectivos filmes. Na parte inferior, a mesma barra com o símbolo de casa, que leva ao usuário para a tela inicial.
 
-Widgets:
+### Widgets utilizados:
 
-- Imagens: Utilizadas na foto de capa e nas fotos dos filmes.
-- Texto: Utilizados nas informações gerais sobre os filmes e sinopses.
-- 
+- Botão: <br> O nome do aplicativo na parte superior é um botão, que leva para a página inicial.
+- Imagens: <br> Utilizadas na foto de capa e nas fotos dos filmes.
+- Texto: <br> Utilizados nas informações gerais sobre os filmes e sinopses.
 
 ![image](https://github.com/user-attachments/assets/6d2cd0b8-0518-467f-b415-7158978374ee)
 ![image](https://github.com/user-attachments/assets/c876db9c-b210-4f05-bafe-cd63152603a5)
