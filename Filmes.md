@@ -16,7 +16,7 @@ Nessa página é possível visualizar as imagens das capas dos filmes apresentad
 
 # 2 - Páginas dos filmes
 
-As páginas dos filmes seguem um mesmo padrão, a única coisa que realmente altera é o conteúdo. Na parte superior o nome do aplicativo, e uma parte contendo a foto de capa do filme, e informações como: Nome, gênero, lançamento, elenco e a empresa responsável pela distribuição. Na parte do meio, mais informações sobre sinopse, trailer, e as redes sociais da empresa. O usuário pode arrastar a tela para baixo, tendo acesso a todas essas informações e a imagens dos respectivos filmes.
+As páginas dos filmes seguem um mesmo padrão, a única coisa que realmente altera é o conteúdo. Na parte superior o nome do aplicativo, e uma parte contendo a foto de capa do filme, e informações como: Nome, gênero, lançamento, elenco e a empresa responsável pela distribuição. Na parte do meio, mais informações sobre sinopse, trailer, e as redes sociais da empresa. O usuário pode arrastar a tela para baixo, tendo acesso a todas essas informações e a imagens dos respectivos filmes. Na parte inferior, a mesma barra com o símbolo de casa, que leva ao usuário para a tela inicial.
 
 Widgets:
 
