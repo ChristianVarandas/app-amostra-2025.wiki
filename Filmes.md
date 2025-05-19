@@ -2,7 +2,7 @@ Essa parte do aplicativo tem o intuito de informar o usuário, sobre os filmes u
 
 # 1 - Página inicial
 
-Nessa página é possível visualizar as imagens das capas dos filmes apresentados. Também conta com novidades recentes na parte de cima da tela. Ao clicar em qualquer um dos filmes na parte de baixo, o usuário é levado até outra página, com informações específicas sobre os filmes. Nessa mesma parte de baixo, é possível arrastar as imagens para o lado, vendo os outros filmes disponíveis. Na parte superior, conta com uma barra de pesquisa, para facilitar a busca pelo filme desejado. Abaixo desta um botão que leva aos filmes listados como favoritos, e outro para acessar o histórico de busca. Na parte inferior da tela, possui uma barra com um simbolo de casa, que representa a tela principal, ao clicar nele, é levado para ela.
+Nessa página é possível visualizar as imagens das capas dos filmes apresentados. Também conta com novidades recentes na parte de cima da tela. Ao clicar em qualquer um dos filmes na parte de baixo, o usuário é levado até outra página, com informações específicas sobre os filmes. Nessa mesma parte de baixo, é possível arrastar as imagens para o lado, vendo os outros filmes disponíveis. Na parte superior, conta com uma barra de pesquisa, para facilitar a busca pelo filme desejado. Abaixo desta um botão que leva aos filmes listados como favoritos, e outro para acessar o histórico de busca. Na parte inferior da tela, possui uma barra com um símbolo de casa, que representa a tela principal, ao clicar nele, é levado para ela.
 
 ### Widgets utilizados:
 
@@ -20,9 +20,9 @@ As páginas dos filmes seguem um mesmo padrão, a única coisa que realmente alt
 
 Widgets:
 
-- Widget
-- Widget
-- Widget
+- Imagens: Utilizadas na foto de capa e nas fotos dos filmes.
+- Texto: Utilizados nas informações gerais sobre os filmes e sinopses.
+- 
 
 ![image](https://github.com/user-attachments/assets/6d2cd0b8-0518-467f-b415-7158978374ee)
 ![image](https://github.com/user-attachments/assets/c876db9c-b210-4f05-bafe-cd63152603a5)
@@ -33,5 +33,9 @@ Widgets:
 ![image](https://github.com/user-attachments/assets/6847efd6-285d-46c5-b880-cc6ed94e17ae)
 ![image](https://github.com/user-attachments/assets/38e34979-c574-48fb-beb2-8921b6ad6799)
 
+# 3 - Mapa de navegação
 
+No mapa de navegação, podemos ver como funcionam as transições de uma página à outra, os métodos de entrada e saída delas. Ao clicar em "entrar", o usuário é levado para a página inicial.
+
+![image](https://github.com/user-attachments/assets/a44c6c5a-e404-441b-a0d0-28ffdca3d388)
 
