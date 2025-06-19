@@ -153,7 +153,7 @@ Logo abaixo vêm os dois campos de entrada de dados. O primeiro é para o e-mail
 Logo abaixo temos botão “ENTRAR”. Ele é um ElevatedButton com fundo amarelo e texto preto. Quando o usuário clica nesse botão, o app navega utilizando o Navigator.push, que leva pra uma tela chamada Inicial  que está no arquivo telainicio.dart, cujo o qual também foi importado lá no início do código.
 No geral, esse código monta uma interface de login bem direta, com visual estilizado e funcionalidade básica de navegação. Não tem autenticação real ou validação dos campos, mas serve como estrutura inicial para levar o usuário até a HomeScreen. Por enquanto, ele apenas serve como uma porta de entrada visual pro usuário acessar o restante do app. (Haverá mudanças posteriores!!).
 
-## Tela Inicial (HomeScreen)
+## Tela Inicial (HomeScreen):
 
 ```csharp
 import 'package:flutter/material.dart';
