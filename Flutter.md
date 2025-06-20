@@ -367,3 +367,19 @@ Na parte de cima da tela tem um título central com a logo simplificada "DBC", e
 Em baixo da barra de busca temos dois botões: "Favoritos" e "Histórico". Os dois são OutlinedButton.icon com ícones e texto na cor branca, e têm bordas contornadas. Eles também não fazem nada ainda, mas já estão complementando no visual do app. Após isso, é possível observar um banner que simula uma área de destaque com novidades de catalogo. Ele é feito com um Container cinza escuro e tem texto de um lado e uma imagem do outro. A imagem representando a obra de adaptação dos games distribuída pela HBO MAX “The Last of Us”.
 
 Mais abaixo, próximo ao fim da tela, temos o campo de “Filmes utilizados”, com um título em branco. Logo após, temos uma ListView com três filmes escolhidos pelo grupo, sendo eles “Central do Brasil” como escolhade filme brasileiro, “Oppenheimer” como escolha de filme extra e por fim “O Show de Truman” como escolha de filme reflexivo. Cada filme é exibido usando uma função chamada movieCard, que cria um campo por assim dizer com a imagem banner de cada filme, um subtítulo (tipo “Filme Brasileiro”) e o nome do filme.
+
+
+
+
+#Informações Importantes!!!
+
+1. Não conseguimos puxar os scripts pelo git pois havia o seguinte erro:
+
+![WhatsApp Image 2025-06-18 at 11 59 13](https://github.com/user-attachments/assets/17551c07-93bb-41dc-b362-1075f7424cc0)
+
+Pedimos ajuda para a professora Nivia e ela também não conseguiu puxar os scripts e nos recomendou colocar os arquivos principais em .TXT e enviar no repositório.
+
+2. Também não foi possivel colocar o video de funcionamento do flutter no github pois meu pc não aguenta a instalação do android studio (Ele começou a desligar sozinho no meio da instalação 😰).
+
+
+
