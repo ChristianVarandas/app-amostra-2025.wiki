@@ -371,7 +371,7 @@ Mais abaixo, próximo ao fim da tela, temos o campo de “Filmes utilizados”, 
 
 
 
-#Informações Importantes!!!
+# Informações Importantes!!!
 
 1. Não conseguimos puxar os scripts pelo git pois havia o seguinte erro:
 
